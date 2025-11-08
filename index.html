@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>💎 IQRA-Collection</title>
+
+
+<link rel="icon" type="image/png" href="ooo.png" />
+
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__left">
+      <div class="logo">IQRA-Collection</div>
+    </div>
+    <nav class="nav__links">
+      <a style="color: blueviolet;" href="#home">Home</a>
+      <a style="color: blueviolet;" href="#products">Products</a>
+      <a style="color: blueviolet;" href="#contact">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <button id="cartBtn" class="cart-btn" aria-label="Open cart">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO / HOME -->
+  <section id="home" class="hero">
+    <div class="hero__content">
+      <h1>Handcrafted Stone Bracelets</h1>
+      <p></p></p>
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+    <div class="hero__image" aria-hidden="true">
+      <img src="ee.jpg" alt="stone bracelets" />
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products-section">
+    <h2 style="text-align: center;">PRODUCTS</h2>
+    <p class="section-sub"></p>
+    <div id="productsGrid" class="products-grid">
+      <!-- JS will render product cards here -->
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+  </section>
+
+  <!-- CART PANEL -->
+  <aside id="cartPanel" class="cart-panel hidden" aria-hidden="true">
+    <div class="cart-panel__header">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="close-btn">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <!-- cart items -->
+    </div>
+    <div class="cart-panel__footer">
+      <div class="cart-total">Total: ₹<span id="cartTotal">0.00</span></div>
+      <button id="checkoutBtn" class="btn">Checkout</button>
+      <button id="clearCartBtn" class="btn btn--ghost">Clear</button>
+    </div>
+  </aside>
+
+  <!-- CONTACT -->
+   <div>
+   <H1 id="contact">CONTACT</H1>
+  <h2>💌  aathikajhan@gmail.com <br>
+      📍  Zam zam store ervadi dhargha ,Ervadi <br>
+      📞  9025121602<br>
+      ⏰  9.00am to 7.00 pm</h2>
+</div>
+
+<a href="https://wa.me/919025121602?text=Hello%20I%20am%20interested%20in%20your%20products" 
+   class="whatsapp-float" 
+   target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+
+
+
+<!-- PRODUCT ZOOM MODAL -->
+<div id="zoomModal" class="zoom-modal hidden">
+  <div class="zoom-content">
+    <span id="closeZoom" class="close-btn">✕</span>
+    <img id="zoomImg" src="" alt="Zoomed product" />
+    <h3 id="zoomName"></h3>
+    <p id="zoomPrice"></p>
+  </div>
+</div>
+
+
+
+
+  ...
+  <footer class="footer">
+    <p><span id="year"></span> IQRA — Handcrafted Bracelets</p>
+  </footer>
+
+  <!-- Add here 👇 -->
+  <div id="zoomModal" class="zoom-modal hidden">
+    <div class="zoom-content">
+      <span id="closeZoom" class="close-btn">✕</span>
+      <img id="zoomImg" src="" alt="Zoomed product" />
+      <h3 id="zoomName"></h3>
+      <p id="zoomPrice"></p>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
+
+
+  <footer class="footer">
+    <p><span id="year"></span> IQRA — Handcrafted Bracelets</p>
+  </footer>
+</body>
+</html>
